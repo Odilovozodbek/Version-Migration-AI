@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Version Migration AI</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><a class="brand" href="/">VERSION <b>MIGRATION AI</b></a><span>Universal project upgrade workspace</span></header>
+<main>
+<section class="hero"><p class="eyebrow">SAFE PROJECT ANALYSIS</p><h1>Eski loyihani<br><em>yangi versiyaga tayyorlang.</em></h1><p>ZIP loyihangizni yuklang. Platforma va versiya belgilarini aniqlab, migratsiya xavflari hamda keyingi qadamlarni ko‘rsating.</p></section>
+<section class="panel"><h2>Loyihani tahlil qilish</h2>
+<label class="drop" id="drop"><input id="file" type="file" accept=".zip"><span class="upload-icon">↑</span><strong id="filename">ZIP faylni tanlang yoki shu yerga tashlang</strong><small>ZIP format · maksimal 100 MB</small></label>
+<label class="field">Maqsadli versiya (ixtiyoriy)<input id="target" placeholder="Masalan: Unity 6 / Python 3.13 / .NET 10"></label>
+<button id="analyze">Loyihani tahlil qilish</button><p class="hint">Xavfsizlik: original arxiv alohida saqlanadi. Yuklangan kod ishga tushirilmaydi.</p><div id="status" role="status"></div></section>
+<section id="results" hidden><h2>Tahlil hisoboti</h2><div id="summary" class="summary"></div><div class="grid"><article class="card"><h3>Topilgan versiyalar</h3><div id="versions"></div></article><article class="card"><h3>Migratsiya tavsiyalari</h3><ul id="recommendations"></ul></article></div><article class="card"><h3>Xavfsizlik va cheklovlar</h3><ul id="warnings"></ul></article><a id="export" class="export">Ishchi nusxani ZIP qilib olish</a></section>
+</main><footer>Version Migration AI · MVP 0.1 · Analyze first, migrate safely</footer><script src="/static/app.js"></script></body></html>
